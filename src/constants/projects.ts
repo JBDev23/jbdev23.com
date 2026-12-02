@@ -7,11 +7,13 @@ export interface Project {
   technologies: string[];
   description: string;
   image?: string;
+  gallery?: string[];
   variant: ProjectVariant;
   category: ProjectCategory[];
   githubUrl?: string;
   liveUrl?: string;
   videoUrl?: string;
+  inProgress?: boolean;
   repositories?: { name: string; url: string }[];
 }
 
@@ -45,6 +47,51 @@ export const PROJECTS: Project[] = [
     ]
   },
   {
+    slug: "movember-alcoi-valencia",
+    title: "Movember Alcoi-València",
+    technologies: ["Next.js", "TypeScript", "TailwindCSS", "Supabase", "Three.js", "Framer Motion", "Resend", "next-intl"],
+    description: "Plataforma web oficial de Movember Alcoi-València en 3 idiomas (ES/VA/EN) con gestión de la campaña 2026 completa: Comida Solidaria, Delantal Solidario 3D y Reto Move 60K.",
+    image: "/images/movember.webp",
+    gallery: [
+      "/images/movember-move.webp",
+      "/images/movember-apron.webp",
+      "/images/movember-lunch.webp"
+    ],
+    variant: "light",
+    category: ["web"],
+    liveUrl: "https://www.movemberalcoivalencia.org"
+  },
+  {
+    slug: "click-and-chef",
+    title: "Click'N Chef",
+    technologies: ["Next.js", "TypeScript", "Java", "Spring Boot", "n8n", "Ollama", "Llama 3.1", "PostgreSQL", "Docker"],
+    description: "Prototipo full-stack desarrollado en equipo para el Hackathon de la Cátedra Mercadona IT (UPV), donde fui seleccionado entre los 8 mejores perfiles.",
+    image: "/images/click-and-chef.webp",
+    variant: "dark",
+    category: ["web"],
+    githubUrl: "https://github.com/JBDev23/click-and-chef"
+  },
+  {
+    slug: "filofarra",
+    title: "FiloFarra",
+    technologies: ["Next.js", "TypeScript", "TailwindCSS", "Supabase", "Resend", "next-intl", "QR Code"],
+    description: "Plataforma web de gestión de entradas, validación de pagos y control de acceso mediante QR para la cena oficial de Filosofía de la UV (~100 asistentes).",
+    image: "/images/filofarra.webp",
+    variant: "primary",
+    category: ["web"],
+    liveUrl: "https://www.filofarra.beer/es"
+  },
+  {
+    slug: "enda-app",
+    title: "EndaApp & NAS",
+    technologies: ["Next.js", "Nest.js", "Prisma", "Docker", "Ubuntu Server", "CasaOS", "LUKS", "Tailscale", "Cloudflare Tunnels", "PostgreSQL"],
+    description: "Infraestructura NAS autohosteada con cifrado LUKS/VeraCrypt y plataforma interna EndaApp en desarrollo para el centro juvenil Juniors M.D. Endavant.",
+    image: "/images/enda-app.webp",
+    variant: "dark",
+    category: ["web", "others"],
+    inProgress: true
+  },
+  {
     slug: "hydraflow",
     title: "Hydraflow",
     technologies: ["React Native", "Nest.js", "TypeScript", "Supabase", "Expo", "PostgreSQL"],
@@ -52,7 +99,8 @@ export const PROJECTS: Project[] = [
     image: "/images/hydraflow.webp",
     variant: "light",
     category: ["mobile"],
-    githubUrl: "https://github.com/JBDev23/hydraflow"
+    githubUrl: "https://github.com/JBDev23/hydraflow",
+    inProgress: true
   },
   {
     slug: "portfolio",

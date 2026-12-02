@@ -137,6 +137,7 @@ export default function ProjectsSection() {
                   link={{ pathname: '/work/[slug]', params: { slug: project.slug } }}
                   image={project.image}
                   variant={project.variant}
+                  inProgress={project.inProgress}
                 />
               </m.div>
             </m.div>

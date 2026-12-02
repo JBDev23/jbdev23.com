@@ -55,7 +55,7 @@
     "edu_desc": "Studied in <alcoy>Alcoy</alcoy> until finishing High School. Currently in my 4th year of Computer Engineering at <upv>UPV</upv> (Valencia), specializing in <software>Software Engineering</software>.",
     "maker_title": "Maker / Tinkering",
     "maker_1": "I own a <bold>3D printer</bold> which I use for personal projects. I use <bold>Blender</bold> for modeling and designing parts.",
-    "maker_2": "Currently assembling and configuring my own <bold>NAS server</bold>.",
+    "maker_2": "Built and maintain my own <bold>NAS server</bold> on Ubuntu Server with LUKS encryption, Docker, Tailscale, and self-hosted services (Immich, Nextcloud, Jellyfin).",
     "skills_title": "Soft Skills",
     "skills_list": [
       "Communication",
@@ -81,7 +81,7 @@
     "mobile_title": "Mobile",
     "mobile_desc": "React Native, Expo, TypeScript",
     "others_title": "Others",
-    "others_desc": "Python, Java, APIs, Scripts, UI/UX"
+    "others_desc": "Docker, Linux/NAS, Python, Java, APIs"
   },
   "Skills": {
     "title": "My Stack",
@@ -118,21 +118,21 @@
     "freelance_cat": "Freelance",
     "freelance_title": "Web Developer & Scripting",
     "freelance_date": "Projects",
-    "freelance_desc": "Development of web platforms and Python automations for various clients. Highlights include the complete creation and deployment of the corporate website for JCP Construcciones (jcpconstrucciones.com).",
+    "freelance_desc": "Development of web platforms and Python automations for various clients. Highlights include the complete creation and deployment of the corporate website for JCP Construcciones (jcpconstrucciones.com) and the ticketing and QR access-control platform for FiloFarra (filofarra.beer).",
     "volunteering_cat": "Volunteering",
     "vol_1_title": "Co-founder & Lead Dev | Movember Alcoy-Valencia",
     "vol_1_date": "2019 - Present",
-    "vol_1_desc": "Co-founder of the initiative. Currently leading the development of its official web platform to raise awareness of the movement and manage fundraising.",
+    "vol_1_desc": "Co-founder of the initiative and lead developer of its official web platform (movemberalcoivalencia.org). Powered the entire 2026 campaign—Charity Lunch, Charity Apron, and the Move 60K Challenge (1,700 km and €1,492 raised). Currently evolving toward the permanent portal and the 2027 edition.",
     "vol_2_title": "Stage Manager & Collaborator | Novaterra Foundation",
     "vol_2_date": "Eventual",
     "vol_2_desc": "Stage manager for the macro-event 'Llums solidaries per novaterra' (+500 attendees). Developed a custom application to manage the rundown and control the show optimally in real-time.",
     "vol_3_title": "Youth Educator & Developer",
     "vol_3_date": "2023 - Present",
-    "vol_3_desc": "Volunteer educator. Created custom software tools for internal group management and developed interactive companion apps for games and activities.",
+    "vol_3_desc": "Volunteer educator. Building custom software tools for internal group management (including EndaApp and its self-hosted NAS server) and developing interactive companion apps for games and activities.",
     "challenges_cat": "Challenges & Projects",
     "chal_1_title": "Competitive Hackathons",
     "chal_1_date": "2026 / Various",
-    "chal_1_desc": "Participated in Shipaton 2026, TechForEquality and DreamBigUPV, designing and programming prototypes (MVPs) collaborating with other developers under time pressure.",
+    "chal_1_desc": "Competed in the Mercadona IT Chair Hackathon at UPV (selected among the top 8 profiles of the event), Shipaton 2026, TechForEquality, and DreamBigUPV, designing and building full-stack prototypes (MVPs) under tight time constraints.",
     "chal_2_title": "Hydraflow App & University Development",
     "chal_2_date": "Continuous",
     "chal_2_desc": "Independent development of Hydraflow (Full Stack mobile App for water consumption tracking) and constant participation in group software projects at university.",
@@ -143,7 +143,8 @@
   "UI": {
     "skip_intro": "Skip Intro",
     "project_img": "PROJECT_IMG",
-    "view_project": "View Project"
+    "view_project": "View Project",
+    "in_progress": "In Progress"
   },
   "Work": {
     "title": "All Projects",
@@ -198,6 +199,22 @@
     "section_3_text": "You can allow, block or delete the cookies installed on your computer by configuring the browser options installed on your computer. Check your browser's instructions and manuals for more information."
   },
   "ProjectsList": {
+    "movember-alcoi-valencia": {
+      "title": "Movember Alcoi-València",
+      "description": "Official trilingual (ES/CA/EN) web platform for the Movember Alcoi-València charity initiative, built with Next.js, Supabase, Three.js, and Resend. Powered the entire 2026 campaign: Charity Lunch group bookings, Charity Apron orders with an interactive 3D viewer and pickup codes, and the Move 60K Challenge featuring a live tracker, PIN-protected digital bib, and badges. Raised €1,492 (100% donated to men's health research) and reached 1,700 collective km (170% of the goal). Currently evolving toward the permanent portal and the 2027 campaign."
+    },
+    "click-and-chef": {
+      "title": "Click'N Chef",
+      "description": "Full-stack prototype developed as a team for the Mercadona IT Chair Hackathon (UPV), where I was selected among the top 8 profiles of the event. Turns a meal idea into either customized ready-to-eat dishes (handling allergies, ingredient portions, and dynamic pricing) or a \"MercaKit\" smart shopping list mapped to Mercadona's ~4,700-product catalog. I led most of the technical development, especially the AI-driven ingredient search and workflow orchestration connecting Next.js, Spring Boot, n8n, and Llama 3.1 served via Ollama on Docker."
+    },
+    "filofarra": {
+      "title": "FiloFarra",
+      "description": "Bilingual (ES/VAL) ticketing and access-control web platform built for the official Philosophy Faculty dinner at the Universitat de València (~100 attendees, executed smoothly in production). Features online seat reservations with dietary/allergy tracking, an admin desk to validate payments and automatically email unique single-use QR passes via Resend, self-service ticket recovery, and an integrated mobile camera QR scanner for real-time door check-in."
+    },
+    "enda-app": {
+      "title": "EndaApp & NAS",
+      "description": "Active work-in-progress project combining custom self-hosted infrastructure and tailored internal software for a youth center (Juniors M.D. Endavant). A repurposed PC runs as a NAS on Ubuntu Server, CasaOS, and Docker with full-disk LUKS encryption, a VeraCrypt-encrypted portable drive, automated nightly rsync backups, remote pre-boot unlocking via Dropbear SSH, and zero-port-exposure networking through Tailscale and Cloudflare Tunnels. Hosts self-hosted services (Immich, Nextcloud, Jellyfin, HeyForm, Rocket.Chat) alongside EndaApp's NestJS/Prisma backend—an internal utilities platform with a Next.js frontend—and upcoming FastAPI microservices."
+    },
     "jcp-construcciones": {
       "title": "JCP Construcciones",
       "description": "Full development and deployment of the corporate website for JCP Obras y Construcciones, an integral renovation company. Platform built with Next.js, React, and TailwindCSS, optimized for SEO and performance, featuring a modern design focused on conversion and project showcase."
@@ -240,6 +257,7 @@
     "overview": "Overview",
     "tech_stack": "Tech Stack",
     "links": "Links",
+    "gallery": "Screenshots",
     "view_source": "View Source",
     "view_website": "Visit Website",
     "next_project": "Next Project",

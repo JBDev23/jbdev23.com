@@ -49,6 +49,7 @@ export default async function ProjectDetail({ params }: { params: Promise<{ slug
 
   const tSlug = await getTranslations('WorkSlug');
   const tProjects = await getTranslations('ProjectsList');
+  const tUI = await getTranslations('UI');
 
   const title = tProjects(`${project.slug}.title`);
   const description = tProjects(`${project.slug}.description`);
@@ -64,7 +65,14 @@ export default async function ProjectDetail({ params }: { params: Promise<{ slug
         </Link>
 
         <div className="brutalist-border bg-white text-black p-6 sm:p-8 md:p-12 brutalist-shadow-dark mb-12">
-          <h1 className="text-4xl sm:text-5xl md:text-7xl font-black uppercase mb-6 break-words">{title}</h1>
+          <div className="flex flex-wrap items-center gap-4 mb-6">
+            <h1 className="text-4xl sm:text-5xl md:text-7xl font-black uppercase break-words">{title}</h1>
+            {project.inProgress && (
+              <span className="bg-accent text-black border-4 border-black px-3 py-1 text-sm md:text-base font-black uppercase tracking-wider shadow-[4px_4px_0_#000000]">
+                {tUI('in_progress')}
+              </span>
+            )}
+          </div>
           <div className="w-full aspect-video bg-gray-200 border-4 border-black mb-8 flex items-center justify-center overflow-hidden">
             {project.videoUrl ? (
               <iframe
@@ -76,7 +84,7 @@ export default async function ProjectDetail({ params }: { params: Promise<{ slug
               />
             ) : project.image ? (
               // eslint-disable-next-line @next/next/no-img-element
-              <img src={project.image} alt={project.title} className="w-full h-full object-cover" />
+              <img src={project.image} alt={title} fetchPriority="high" className="w-full h-full object-cover" />
             ) : (
               <span className="font-black text-2xl sm:text-4xl text-gray-400">PROJECT_IMG</span>
             )}
@@ -126,6 +134,25 @@ export default async function ProjectDetail({ params }: { params: Promise<{ slug
               )}
             </div>
           </div>
+
+          {project.gallery && project.gallery.length > 0 && (
+            <div className="mt-12 pt-8 border-t-4 border-black">
+              <h3 className="text-3xl font-black uppercase border-b-4 border-black pb-2 mb-6">{tSlug('gallery')}</h3>
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+                {project.gallery.map((imgSrc, idx) => (
+                  <div key={idx} className="aspect-video w-full overflow-hidden border-4 border-black bg-gray-200 shadow-[4px_4px_0_#000000]">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src={imgSrc}
+                      alt={`${title} ${idx + 2}`}
+                      loading="lazy"
+                      className="w-full h-full object-cover"
+                    />
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
         </div>
       </section>
 

@@ -8,9 +8,10 @@ interface ProjectCardProps {
   link: React.ComponentProps<typeof Link>['href'];
   image?: string;
   variant?: 'light' | 'primary' | 'accent' | 'dark' | 'cyan' | 'magenta';
+  inProgress?: boolean;
 }
 
-export default function ProjectCard({ title, technologies, description, link, image, variant = 'light' }: ProjectCardProps) {
+export default function ProjectCard({ title, technologies, description, link, image, variant = 'light', inProgress = false }: ProjectCardProps) {
   const t = useTranslations("UI");
   const isPrimary = variant === 'primary';
   const isAccent = variant === 'accent';
@@ -53,6 +54,11 @@ export default function ProjectCard({ title, technologies, description, link, im
           <img src={image} alt={title} className="w-full h-full object-cover" />
         ) : (
           <span className="font-black text-4xl">{t("project_img")}</span>
+        )}
+        {inProgress && (
+          <span className="absolute top-3 left-3 bg-accent text-black border-2 border-black px-2.5 py-1 text-xs font-black uppercase tracking-wider shadow-[3px_3px_0_#000000]">
+            {t("in_progress")}
+          </span>
         )}
       </div>
       <div className="flex-1 flex flex-col">

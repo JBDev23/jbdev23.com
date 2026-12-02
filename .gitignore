@@ -58,3 +58,8 @@ audit-videos/
 *.mp4
 *.webm
 *.mkv
+
+# Documentos de trabajo / copy
+*.xlsx
+linkedin-proyectos.md
+linkedin-media/

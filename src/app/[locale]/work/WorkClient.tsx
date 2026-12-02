@@ -74,6 +74,7 @@ function WorkContent() {
               link={{ pathname: '/work/[slug]', params: { slug: project.slug } }}
               image={project.image}
               variant={project.variant}
+              inProgress={project.inProgress}
             />
           ))}
           

@@ -4,6 +4,7 @@ import { useRef } from 'react';
 import { m, useScroll, useTransform, useSpring } from "framer-motion";
 import { useTranslations } from 'next-intl';
 import { usePerformanceTier } from '@/hooks/usePerformanceTier';
+import { siteConfig } from '@/config/site';
 import Image from 'next/image';
 
 const aboutText = Array(20).fill("ABOUT ME").join(" • ") + " • ";
@@ -127,11 +128,11 @@ export default function AboutSection() {
               </div>
 
               <div className="flex flex-col gap-4 w-full">
-                <a href="#" className="bg-background text-foreground font-black uppercase text-xl px-6 py-4 border-4 border-background shadow-[6px_6px_0px_0px_var(--cyan)] hover:translate-x-2 transition-transform duration-300 flex justify-between items-center group">
+                <a href={siteConfig.links.linkedin} target="_blank" rel="noopener noreferrer" className="bg-background text-foreground font-black uppercase text-xl px-6 py-4 border-4 border-background shadow-[6px_6px_0px_0px_var(--cyan)] hover:translate-x-2 transition-transform duration-300 flex justify-between items-center group">
                   <span>LinkedIn</span>
                   <span className="text-cyan group-hover:rotate-45 transition-transform duration-300">↗</span>
                 </a>
-                <a href="#" className="bg-background text-foreground font-black uppercase text-xl px-6 py-4 border-4 border-background shadow-[6px_6px_0px_0px_var(--cyan)] hover:translate-x-2 transition-transform duration-300 flex justify-between items-center group">
+                <a href={siteConfig.links.github} target="_blank" rel="noopener noreferrer" className="bg-background text-foreground font-black uppercase text-xl px-6 py-4 border-4 border-background shadow-[6px_6px_0px_0px_var(--cyan)] hover:translate-x-2 transition-transform duration-300 flex justify-between items-center group">
                   <span>GitHub</span>
                   <span className="text-cyan group-hover:rotate-45 transition-transform duration-300">↗</span>
                 </a>

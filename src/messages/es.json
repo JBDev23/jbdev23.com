@@ -55,7 +55,7 @@
     "edu_desc": "Estudié en <alcoy>Alcoy</alcoy> hasta finalizar Bachiller. Actualmente curso 4º año de Ingeniería Informática en la <upv>UPV</upv> (València), especializándome en la rama de <software>Ingeniería del Software</software>.",
     "maker_title": "Maker / Tinkering",
     "maker_1": "Tengo una <bold>impresora 3D</bold> con la que realizo proyectos propios. Utilizo <bold>Blender</bold> para el modelado y diseño de piezas.",
-    "maker_2": "Actualmente estoy montando y configurando mi propio <bold>servidor NAS</bold>.",
+    "maker_2": "He montado y mantengo mi propio <bold>servidor NAS</bold> en Ubuntu Server con cifrado LUKS, Docker, Tailscale y servicios autohosteados (Immich, Nextcloud, Jellyfin).",
     "skills_title": "Soft Skills",
     "skills_list": [
       "Comunicación",
@@ -81,7 +81,7 @@
     "mobile_title": "Mobile",
     "mobile_desc": "React Native, Expo, TypeScript",
     "others_title": "Otros",
-    "others_desc": "Python, Java, APIs, Scripts, UI/UX"
+    "others_desc": "Docker, Linux/NAS, Python, Java, APIs"
   },
   "Skills": {
     "title": "Mi Stack",
@@ -118,21 +118,21 @@
     "freelance_cat": "Freelance",
     "freelance_title": "Desarrollador Web & Scripting",
     "freelance_date": "Proyectos",
-    "freelance_desc": "Desarrollo de plataformas web y automatizaciones en Python para diversos clientes. Destaca la creación y despliegue íntegro de la web corporativa para JCP Construcciones (jcpconstrucciones.com).",
+    "freelance_desc": "Desarrollo de plataformas web y automatizaciones en Python para diversos clientes. Destacan la creación y despliegue íntegro de la web corporativa para JCP Construcciones (jcpconstrucciones.com) y la plataforma de gestión de entradas y control de acceso QR para FiloFarra (filofarra.beer).",
     "volunteering_cat": "Voluntariado",
     "vol_1_title": "Cofundador & Lead Dev | Movember Alcoy-Valencia",
     "vol_1_date": "2019 - Presente",
-    "vol_1_desc": "Cofundador de la iniciativa. Actualmente liderando el desarrollo de su plataforma web oficial para visibilizar el movimiento y gestionar la recaudación.",
+    "vol_1_desc": "Cofundador de la iniciativa y responsable del desarrollo de su plataforma web oficial (movemberalcoivalencia.org). En la campaña 2026 gestionó la Comida Solidaria, el Delantal Solidario y el Reto Move 60K (1.700 km y 1.492 € recaudados). Actualmente en evolución para la sección general y la edición 2027.",
     "vol_2_title": "Colaborador & Regidor | Fundación Novaterra",
     "vol_2_date": "Eventual",
     "vol_2_desc": "Regidor del macro-evento 'Llums solidaries per Novaterra' (+500 asistentes). Desarrollé una aplicación propia para llevar la escaleta y control del espectáculo de forma óptima en tiempo real.",
     "vol_3_title": "Educador Juvenil & Desarrollador",
     "vol_3_date": "2023 - Presente",
-    "vol_3_desc": "Educador voluntario. Creación de herramientas de software a medida para la gestión interna del grupo y desarrollo de apps interactivas de apoyo para juegos y actividades.",
+    "vol_3_desc": "Educador voluntario. Creación de herramientas de software a medida para la gestión interna del grupo (como EndaApp y su servidor NAS autohosteado) y desarrollo de apps interactivas de apoyo para juegos y actividades.",
     "challenges_cat": "Retos & Proyectos",
     "chal_1_title": "Hackathones Competitivas",
     "chal_1_date": "2026 / Varios",
-    "chal_1_desc": "Participación en Shipaton 2026, TechForEquality y DreamBigUPV, diseñando y programando prototipos (MVPs) colaborando con otros desarrolladores bajo presión de tiempo.",
+    "chal_1_desc": "Participación en el Hackathon de la Cátedra Mercadona IT de la UPV (seleccionado entre los 8 mejores perfiles del evento), Shipaton 2026, TechForEquality y DreamBigUPV, diseñando y programando prototipos (MVPs) bajo presión de tiempo.",
     "chal_2_title": "App Hydraflow & Desarrollo Universitario",
     "chal_2_date": "Continuo",
     "chal_2_desc": "Desarrollo independiente de Hydraflow (App mobile Full Stack para el registro de consumo de agua) y participación constante en proyectos software grupales en la universidad.",
@@ -143,7 +143,8 @@
   "UI": {
     "skip_intro": "Saltar Intro",
     "project_img": "IMG_PROYECTO",
-    "view_project": "Ver Proyecto"
+    "view_project": "Ver Proyecto",
+    "in_progress": "En desarrollo"
   },
   "Work": {
     "title": "Todos los Proyectos",
@@ -198,6 +199,22 @@
     "section_3_text": "Puede usted permitir, bloquear o eliminar las cookies instaladas en su equipo mediante la configuración de las opciones del navegador instalado en su ordenador. Consulte las instrucciones y manuales de su navegador para ampliar esta información."
   },
   "ProjectsList": {
+    "movember-alcoi-valencia": {
+      "title": "Movember Alcoi-València",
+      "description": "Plataforma web oficial de la iniciativa solidaria Movember Alcoi-València en 3 idiomas (ES/VA/EN), construida con Next.js, Supabase, Three.js y Resend. Gestionó la campaña 2026 al completo: reservas de la Comida Solidaria, pedidos del Delantal Solidario con visor 3D interactivo y códigos de recogida, y el Reto Move 60K con marcador en directo, dorsal digital protegido por PIN e insignias. Se recaudaron 1.492 € íntegros para salud masculina y se alcanzaron 1.700 km colectivos (170 % de la meta). Actualmente en evolución hacia la sección general y la futura campaña 2027."
+    },
+    "click-and-chef": {
+      "title": "Click'N Chef",
+      "description": "Prototipo full-stack desarrollado en equipo para el Hackathon de la Cátedra Mercadona IT (UPV), donde fui seleccionado entre los 8 mejores perfiles del evento. Permite partir de una idea de comida para personalizar platos de «Listo para Comer» (alergias, cantidades y precio dinámico) o generar un «MercaKit» con los productos exactos del catálogo de Mercadona (~4.700 referencias). Lideré gran parte del desarrollo técnico, especialmente la arquitectura de búsqueda inteligente de ingredientes y orquestación de IA conectando Next.js, Spring Boot, n8n y Llama 3.1 sobre Ollama en Docker."
+    },
+    "filofarra": {
+      "title": "FiloFarra",
+      "description": "Plataforma web bilingüe (ES/VAL) de gestión de entradas y control de acceso para la cena oficial de estudiantes de la Facultad de Filosofía de la Universitat de València (~100 asistentes, ejecutada en producción sin incidencias). Incluye reserva online con control de dietas y alergias, panel de administración para validar pagos y generar pases QR únicos de un solo uso enviados automáticamente por correo con Resend, recuperación de tickets y escáner QR móvil integrado para el check-in en puerta en tiempo real."
+    },
+    "enda-app": {
+      "title": "EndaApp & NAS",
+      "description": "Proyecto en desarrollo activo que combina infraestructura propia y software a medida para un centro juvenil (Juniors M.D. Endavant). Un ordenador antiguo reutilizado actúa como servidor NAS con Ubuntu Server, CasaOS y Docker, cifrado de disco completo con LUKS, disco externo cifrado con VeraCrypt, copias nocturnas con rsync, desbloqueo remoto pre-arranque vía Dropbear SSH y acceso seguro sin abrir puertos mediante Tailscale y Cloudflare Tunnels. Aloja servicios autohosteados (Immich, Nextcloud, Jellyfin, HeyForm, Rocket.Chat) junto al backend en NestJS/Prisma de EndaApp —app de utilidades internas con frontend en Next.js— y futuros microservicios en FastAPI."
+    },
     "jcp-construcciones": {
       "title": "JCP Construcciones",
       "description": "Desarrollo y despliegue íntegro de la web corporativa para JCP Obras y Construcciones, empresa de reformas integrales y piscinas. Plataforma construida con Next.js, React y TailwindCSS, optimizada para SEO y rendimiento, con un diseño moderno enfocado en la conversión y la presentación de proyectos."
@@ -240,6 +257,7 @@
     "overview": "Resumen",
     "tech_stack": "Tecnologías",
     "links": "Enlaces",
+    "gallery": "Capturas",
     "view_source": "Ver Código Fuente",
     "view_website": "Visitar Web",
     "next_project": "Siguiente Proyecto",

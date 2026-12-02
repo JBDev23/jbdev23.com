@@ -27,6 +27,7 @@ const SKILLS_DATA = [
       { name: "Next.js", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" },
       { name: "Tailwind CSS", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" },
       { name: "Framer Motion", icon: "https://cdn.simpleicons.org/framer/000000" },
+      { name: "Three.js", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/threejs/threejs-original.svg" },
       { name: "Remotion", icon: "" },
       { name: "Expo", icon: "https://cdn.simpleicons.org/expo/000000" },
       { name: "NativeWind", icon: "https://cdn.simpleicons.org/tailwindcss" }
@@ -39,9 +40,12 @@ const SKILLS_DATA = [
       { name: "Node.js", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" },
       { name: "Express", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" },
       { name: "NestJS", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nestjs/nestjs-original.svg" },
+      { name: "Spring Boot", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" },
       { name: "FastAPI", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" },
       { name: "PostgreSQL", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" },
+      { name: "Supabase", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" },
       { name: "Prisma", icon: "https://cdn.simpleicons.org/prisma" },
+      { name: "n8n", icon: "https://cdn.simpleicons.org/n8n" },
       { name: "Groq (AI)", icon: "" },
       { name: "Ollama", icon: "https://cdn.simpleicons.org/ollama" }
     ]
@@ -52,6 +56,9 @@ const SKILLS_DATA = [
     skills: [
       { name: "Git / GitHub", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" },
       { name: "Docker", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" },
+      { name: "Linux / Ubuntu", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" },
+      { name: "Cloudflare", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cloudflare/cloudflare-original.svg" },
+      { name: "Tailscale", icon: "https://cdn.simpleicons.org/tailscale/000000" },
       { name: "Vercel", icon: "https://cdn.simpleicons.org/vercel/000000" },
       { name: "Railway", icon: "https://cdn.simpleicons.org/railway/000000" },
       { name: "Neon DB", icon: "https://cdn.simpleicons.org/neon" },
