@@ -2,7 +2,7 @@
 
 import { useRef } from 'react';
 import { m, useScroll, useTransform, useSpring } from "framer-motion";
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import { usePerformanceTier } from '@/hooks/usePerformanceTier';
 import { siteConfig } from '@/config/site';
 import Image from 'next/image';
@@ -13,6 +13,10 @@ const softwareText = Array(20).fill("SOFTWARE ENGINEER").join(" • ") + " • "
 
 export default function AboutSection() {
   const t = useTranslations('About');
+  const locale = useLocale();
+  const cvLang = locale === 'es' ? 'ES' : 'EN';
+  const visualCvHref = `/cv/CV_Jordi_Barrachina_${cvLang}_Visual.pdf`;
+  const atsCvHref = `/cv/CV_Jordi_Barrachina_${cvLang}_ATS.pdf`;
   const containerRef = useRef<HTMLDivElement>(null);
   const { shouldReduceAnimations, isMobile } = usePerformanceTier();
   const disableAnim = shouldReduceAnimations || isMobile;
@@ -196,25 +200,45 @@ export default function AboutSection() {
               </div>
             </m.div>
 
-            <m.a
-              href="/cv.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
+            <m.div
               initial={{ opacity: 0, y: 60 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-80px" }}
               transition={{ type: "spring", stiffness: 100, damping: 20, delay: 0.1 }}
-              className="block relative w-full group cursor-pointer hover:-translate-y-1 transition-transform duration-300 mt-2"
+              className="block relative w-full group mt-2"
             >
               <div className="absolute inset-0 bg-magenta translate-x-3 translate-y-3 border-4 border-foreground transition-transform duration-300 group-hover:translate-x-4 group-hover:translate-y-4"></div>
-              <div className="relative w-full bg-background border-4 border-foreground text-foreground px-8 py-6 rotate-0 md:rotate-[1deg] group-hover:rotate-[0deg] transition-all duration-300 flex justify-between items-center">
-                <div>
-                  <h3 className="font-black text-2xl md:text-3xl uppercase leading-none mb-2">{t('cv_title')}</h3>
-                  <span className="font-mono font-bold uppercase tracking-widest text-sm opacity-70 underline decoration-2 underline-offset-4">{t('cv_download')}</span>
+              <div className="relative w-full bg-background border-4 border-foreground text-foreground px-6 py-6 md:px-8 rotate-0 md:rotate-[1deg] group-hover:rotate-[0deg] transition-all duration-300 flex flex-col gap-5">
+                <div className="flex justify-between items-center gap-4">
+                  <div>
+                    <h3 className="font-black text-2xl md:text-3xl uppercase leading-none mb-2">{t('cv_title')}</h3>
+                    <span className="font-mono font-bold uppercase tracking-widest text-sm opacity-70">{t('cv_download')} ({cvLang})</span>
+                  </div>
+                  <span className="text-4xl font-black text-magenta leading-none">↓</span>
                 </div>
-                <span className="text-5xl font-black group-hover:animate-bounce">↓</span>
+
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <a
+                    href={visualCvHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="bg-foreground text-background border-2 border-foreground px-4 py-3 font-mono font-black uppercase text-sm tracking-wide flex items-center justify-between gap-2 hover:bg-magenta hover:text-black transition-colors"
+                  >
+                    <span>{t('cv_visual')}</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                  <a
+                    href={atsCvHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="bg-background text-foreground border-2 border-foreground px-4 py-3 font-mono font-black uppercase text-sm tracking-wide flex items-center justify-between gap-2 hover:bg-accent hover:text-black transition-colors"
+                  >
+                    <span>{t('cv_ats')}</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
               </div>
-            </m.a>
+            </m.div>
 
           </div>
 

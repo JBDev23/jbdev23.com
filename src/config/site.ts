@@ -4,7 +4,7 @@ export const siteConfig = {
   email: "jordibarrachinam@gmail.com",
   links: {
     github: "https://github.com/JBDev23",
-    linkedin: "https://www.linkedin.com/in/jordi-barrachina-m%C3%A9ndez/",
+    linkedin: "https://www.linkedin.com/in/jordi-barrachina-mendez/",
   },
   url: "https://www.jbdev23.com",
 };
