@@ -140,7 +140,7 @@
     "chal_2_desc": "Desarrollo independiente de Hydraflow (App mobile Full Stack para el registro de consumo de agua) y participación constante en proyectos software grupales en la universidad.",
     "chal_3_title": "Algoritmia (AdventOfCode)",
     "chal_3_date": "Anual",
-    "chal_3_desc": "Enfrentamiento a retos complejos de lógica y estructuras de datos participando en los desafíos de programación de Advent Of Code."
+    "chal_3_desc": "Resolución anual en Python de los retos de lógica, grafos y estructuras de datos de Advent of Code (ediciones 2024–2026), coronado con el desarrollo de un visualizador web interactivo paso a paso para los 12 días de 2026 (aoc.jbdev23.com)."
   },
   "UI": {
     "skip_intro": "Saltar Intro",
@@ -216,6 +216,10 @@
     "enda-app": {
       "title": "EndaApp & NAS",
       "description": "Proyecto en desarrollo activo que combina infraestructura propia y software a medida para un centro juvenil (Juniors M.D. Endavant). Un ordenador antiguo reutilizado actúa como servidor NAS con Ubuntu Server, CasaOS y Docker, cifrado de disco completo con LUKS, disco externo cifrado con VeraCrypt, copias nocturnas con rsync, desbloqueo remoto pre-arranque vía Dropbear SSH y acceso seguro sin abrir puertos mediante Tailscale y Cloudflare Tunnels. Aloja servicios autohosteados (Immich, Nextcloud, Jellyfin, HeyForm, Rocket.Chat) junto al backend en NestJS/Prisma de EndaApp —app de utilidades internas con frontend en Next.js— y futuros microservicios en FastAPI."
+    },
+    "advent-of-code": {
+      "title": "Advent of Code 2026",
+      "description": "Visualizador web interactivo con estética Christmas Neo-Brutalist para explorar los 12 retos (24 estrellas) de Advent of Code 2026, junto a mi repositorio de soluciones en Python (ediciones 2024–2026). Incluye 24 visualizaciones algorítmicas paso a paso con controles de reproducción, velocidad y datasets sintéticos propios, enunciados resumidos en español y extracción automática del código Python por parte resaltado en servidor con Shiki. Construido con Next.js 16, React 19 y Tailwind CSS v4, con cero cookies y Open Graph dinámico por día."
     },
     "jcp-construcciones": {
       "title": "JCP Construcciones",

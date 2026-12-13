@@ -140,7 +140,7 @@
     "chal_2_desc": "Independent development of Hydraflow (Full Stack mobile App for water consumption tracking) and constant participation in group software projects at university.",
     "chal_3_title": "Algorithmics (AdventOfCode)",
     "chal_3_date": "Annual",
-    "chal_3_desc": "Tackling complex logic and data structure challenges by participating in the Advent Of Code programming challenges."
+    "chal_3_desc": "Annual Python problem-solving across logic, graph, and data-structure challenges in Advent of Code (2024–2026 editions), culminating in an interactive step-by-step web visualizer for all 12 days of 2026 (aoc.jbdev23.com)."
   },
   "UI": {
     "skip_intro": "Skip Intro",
@@ -216,6 +216,10 @@
     "enda-app": {
       "title": "EndaApp & NAS",
       "description": "Active work-in-progress project combining custom self-hosted infrastructure and tailored internal software for a youth center (Juniors M.D. Endavant). A repurposed PC runs as a NAS on Ubuntu Server, CasaOS, and Docker with full-disk LUKS encryption, a VeraCrypt-encrypted portable drive, automated nightly rsync backups, remote pre-boot unlocking via Dropbear SSH, and zero-port-exposure networking through Tailscale and Cloudflare Tunnels. Hosts self-hosted services (Immich, Nextcloud, Jellyfin, HeyForm, Rocket.Chat) alongside EndaApp's NestJS/Prisma backend—an internal utilities platform with a Next.js frontend—and upcoming FastAPI microservices."
+    },
+    "advent-of-code": {
+      "title": "Advent of Code 2026",
+      "description": "Interactive Christmas Neo-Brutalist web visualizer for exploring all 12 challenges (24 stars) of Advent of Code 2026, paired with my Python solutions repository (2024–2026 editions). Features 24 step-by-step algorithm visualizations with playback speed controls and custom deterministic synthetic datasets, summarized problem statements, and automatic per-part Python source extraction with server-side Shiki highlighting. Built with Next.js 16, React 19, and Tailwind CSS v4, featuring zero cookies and dynamic per-day Open Graph cards."
     },
     "jcp-construcciones": {
       "title": "JCP Construcciones",

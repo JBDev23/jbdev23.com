@@ -92,6 +92,18 @@ export const PROJECTS: Project[] = [
     inProgress: true
   },
   {
+    slug: "advent-of-code",
+    title: "Advent of Code",
+    technologies: ["Next.js", "React", "TypeScript", "TailwindCSS", "Python", "Shiki"],
+    description: "Visualizador web interactivo para Advent of Code 2026 con 24 visualizaciones paso a paso, visor de soluciones en Python con Shiki y repositorio de ediciones 2024–2026.",
+    image: "/images/advent-of-code.webp",
+    videoUrl: "https://www.youtube.com/embed/CIIMhqrfY68?rel=0&cc_load_policy=0&vq=hd1080",
+    variant: "primary",
+    category: ["web", "others"],
+    githubUrl: "https://github.com/JBDev23/Advent-of-Code",
+    liveUrl: "https://aoc.jbdev23.com/2026"
+  },
+  {
     slug: "hydraflow",
     title: "Hydraflow",
     technologies: ["React Native", "Nest.js", "TypeScript", "Supabase", "Expo", "PostgreSQL"],
