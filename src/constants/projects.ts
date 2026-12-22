@@ -19,16 +19,35 @@ export interface Project {
 
 export const PROJECTS: Project[] = [
   {
-    slug: "quorum",
-    title: "quorum",
-    technologies: ["React Native", "TypeScript", "Supabase", "Nativewind", "Expo", "RevenueCat"],
-    description: "Aplicación móvil diseñada para modernizar la gobernanza comunitaria y facilitar la toma de decisiones asíncrona. Construida con React Native y Supabase, integra un sistema completo de votaciones, gestión de usuarios en tiempo real y monetización a través de RevenueCat, ofreciendo una experiencia fluida y escalable. Proyecto desarrollado como participación para la Shipathon 2026.",
-    image: "/images/quorum.webp",
-    videoUrl: "https://www.youtube.com/embed/9T70437vxhc?cc_load_policy=0&vq=hd1080",
+    slug: "easycare",
+    title: "easyCare",
+    technologies: ["React Native", "Expo", "WatermelonDB", "Spring Boot", "PostgreSQL", "Groq AI", "Next.js", "TypeScript", "TailwindCSS", "Docker"],
+    description: "Plataforma integral de coordinación de cuidados a domicilio para personas mayores: app móvil Offline-First (3 modos), backend Spring Boot con IA para traspasos por voz y escáner de recetas, y landing + Design System interactivo en Next.js.",
+    image: "/images/easycare.webp",
+    videoUrl: "https://www.youtube.com/embed/BFPipB4TUiY?rel=0&cc_load_policy=0&vq=hd1080",
+    variant: "dark",
+    category: ["mobile", "web"],
+    liveUrl: "https://easycare-web.vercel.app",
+    repositories: [
+      { name: "Mobile App (Offline-First)", url: "https://github.com/easyCareOrg/easycare-mobile" },
+      { name: "Backend & AI (Spring Boot)", url: "https://github.com/easyCareOrg/easycare-backend" },
+      { name: "Landing & Design System", url: "https://github.com/easyCareOrg/easycare-web" }
+    ]
+  },
+  {
+    slug: "movember-alcoi-valencia",
+    title: "Movember Alcoi-València",
+    technologies: ["Next.js", "TypeScript", "TailwindCSS", "Supabase", "Three.js", "Framer Motion", "Resend", "next-intl"],
+    description: "Plataforma web oficial de Movember Alcoi-València en 3 idiomas (ES/VA/EN) con gestión de la campaña 2026 completa: Comida Solidaria, Delantal Solidario 3D y Reto Move 60K.",
+    image: "/images/movember.webp",
+    gallery: [
+      "/images/movember-move.webp",
+      "/images/movember-apron.webp",
+      "/images/movember-lunch.webp"
+    ],
     variant: "light",
-    category: ["mobile"],
-    githubUrl: "https://github.com/JBDev23/quorum",
-    liveUrl: "https://devpost.com/software/quorum-u1zkid"
+    category: ["web"],
+    liveUrl: "https://www.movemberalcoivalencia.org"
   },
   {
     slug: "inazuma-endavant",
@@ -47,19 +66,16 @@ export const PROJECTS: Project[] = [
     ]
   },
   {
-    slug: "movember-alcoi-valencia",
-    title: "Movember Alcoi-València",
-    technologies: ["Next.js", "TypeScript", "TailwindCSS", "Supabase", "Three.js", "Framer Motion", "Resend", "next-intl"],
-    description: "Plataforma web oficial de Movember Alcoi-València en 3 idiomas (ES/VA/EN) con gestión de la campaña 2026 completa: Comida Solidaria, Delantal Solidario 3D y Reto Move 60K.",
-    image: "/images/movember.webp",
-    gallery: [
-      "/images/movember-move.webp",
-      "/images/movember-apron.webp",
-      "/images/movember-lunch.webp"
-    ],
+    slug: "quorum",
+    title: "quorum",
+    technologies: ["React Native", "TypeScript", "Supabase", "Nativewind", "Expo", "RevenueCat"],
+    description: "Aplicación móvil diseñada para modernizar la gobernanza comunitaria y facilitar la toma de decisiones asíncrona. Construida con React Native y Supabase, integra un sistema completo de votaciones, gestión de usuarios en tiempo real y monetización a través de RevenueCat, ofreciendo una experiencia fluida y escalable. Proyecto desarrollado como participación para la Shipathon 2026.",
+    image: "/images/quorum.webp",
+    videoUrl: "https://www.youtube.com/embed/9T70437vxhc?cc_load_policy=0&vq=hd1080",
     variant: "light",
-    category: ["web"],
-    liveUrl: "https://www.movemberalcoivalencia.org"
+    category: ["mobile"],
+    githubUrl: "https://github.com/JBDev23/quorum",
+    liveUrl: "https://devpost.com/software/quorum-u1zkid"
   },
   {
     slug: "click-and-chef",

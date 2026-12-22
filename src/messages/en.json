@@ -135,9 +135,9 @@
     "chal_1_title": "Competitive Hackathons",
     "chal_1_date": "2026 / Various",
     "chal_1_desc": "Competed in the Mercadona IT Chair Hackathon at UPV (selected among the top 8 profiles of the event), Shipaton 2026, TechForEquality, and DreamBigUPV, designing and building full-stack prototypes (MVPs) under tight time constraints.",
-    "chal_2_title": "Hydraflow App & University Development",
-    "chal_2_date": "Continuous",
-    "chal_2_desc": "Independent development of Hydraflow (Full Stack mobile App for water consumption tracking) and constant participation in group software projects at university.",
+    "chal_2_title": "easyCare (UPV Capstone) & Hydraflow App",
+    "chal_2_date": "2026 / Ongoing",
+    "chal_2_desc": "Product Owner and full-stack developer of easyCare within a multidisciplinary UPV team (5 Computer Engineering + 2 Fine Arts students): Offline-First mobile app with AI, Spring Boot backend, and sole ownership of its Next.js website and interactive Design System. Alongside this, independent development of Hydraflow (full-stack hydration mobile app).",
     "chal_3_title": "Algorithmics (AdventOfCode)",
     "chal_3_date": "Annual",
     "chal_3_desc": "Annual Python problem-solving across logic, graph, and data-structure challenges in Advent of Code (2024–2026 editions), culminating in an interactive step-by-step web visualizer for all 12 days of 2026 (aoc.jbdev23.com)."
@@ -201,6 +201,10 @@
     "section_3_text": "You can allow, block or delete the cookies installed on your computer by configuring the browser options installed on your computer. Check your browser's instructions and manuals for more information."
   },
   "ProjectsList": {
+    "easycare": {
+      "title": "easyCare",
+      "description": "End-to-end home elderly care coordination platform built in 3 months by a multidisciplinary UPV team (5 Computer Engineering + 2 Fine Arts students). Features a trilingual (ES/VA/EN) Offline-First mobile app with eMAR medication tracking, clinical logbook, AI voice shift handovers and prescription scanning (Groq), family chat, offline emergency card, weekly PDF reports, and an accessible Senior Mode, powered by a Spring Boot + PostgreSQL backend. Served as Product Owner and Full-Stack developer—leading sprint prioritization and cross-disciplinary alignment with Fine Arts—and built the official website and live Design System explorer (/design-system) from scratch in Next.js."
+    },
     "movember-alcoi-valencia": {
       "title": "Movember Alcoi-València",
       "description": "Official trilingual (ES/CA/EN) web platform for the Movember Alcoi-València charity initiative, built with Next.js, Supabase, Three.js, and Resend. Powered the entire 2026 campaign: Charity Lunch group bookings, Charity Apron orders with an interactive 3D viewer and pickup codes, and the Move 60K Challenge featuring a live tracker, PIN-protected digital bib, and badges. Raised €1,492 (100% donated to men's health research) and reached 1,700 collective km (170% of the goal). Currently evolving toward the permanent portal and the 2027 campaign."

@@ -135,9 +135,9 @@
     "chal_1_title": "Hackathones Competitivas",
     "chal_1_date": "2026 / Varios",
     "chal_1_desc": "Participación en el Hackathon de la Cátedra Mercadona IT de la UPV (seleccionado entre los 8 mejores perfiles del evento), Shipaton 2026, TechForEquality y DreamBigUPV, diseñando y programando prototipos (MVPs) bajo presión de tiempo.",
-    "chal_2_title": "App Hydraflow & Desarrollo Universitario",
-    "chal_2_date": "Continuo",
-    "chal_2_desc": "Desarrollo independiente de Hydraflow (App mobile Full Stack para el registro de consumo de agua) y participación constante en proyectos software grupales en la universidad.",
+    "chal_2_title": "easyCare (Proyecto UPV) & App Hydraflow",
+    "chal_2_date": "2026 / Continuo",
+    "chal_2_desc": "Product Owner y desarrollador full-stack de easyCare en un equipo multidisciplinar de la UPV (5 de Informática y 2 de Bellas Artes): app móvil Offline-First con IA, backend Spring Boot y autoría íntegra de su web y Design System interactivo en Next.js. En paralelo, desarrollo independiente de Hydraflow (app móvil full-stack de hidratación).",
     "chal_3_title": "Algoritmia (AdventOfCode)",
     "chal_3_date": "Anual",
     "chal_3_desc": "Resolución anual en Python de los retos de lógica, grafos y estructuras de datos de Advent of Code (ediciones 2024–2026), coronado con el desarrollo de un visualizador web interactivo paso a paso para los 12 días de 2026 (aoc.jbdev23.com)."
@@ -201,6 +201,10 @@
     "section_3_text": "Puede usted permitir, bloquear o eliminar las cookies instaladas en su equipo mediante la configuración de las opciones del navegador instalado en su ordenador. Consulte las instrucciones y manuales de su navegador para ampliar esta información."
   },
   "ProjectsList": {
+    "easycare": {
+      "title": "easyCare",
+      "description": "Plataforma integral de coordinación de cuidados a domicilio para personas mayores desarrollada en 3 meses por un equipo de 5 estudiantes de Ingeniería Informática y 2 de Bellas Artes (UPV). Combina una app móvil Offline-First en 3 idiomas (ES/VA/EN) con control de medicación (eMAR), bitácora, traspasos de turno por voz y escáner de recetas con IA (Groq), chat familiar, ficha de emergencia, informes PDF y un Modo Adulto Mayor accesible; respaldada por un backend en Spring Boot + PostgreSQL. Ejercí como Product Owner y desarrollador Full-Stack —coordinando sprints, prioridades y la integración con Bellas Artes— y diseñé e implementé íntegramente la web oficial y el explorador vivo del Design System (/design-system) en Next.js."
+    },
     "movember-alcoi-valencia": {
       "title": "Movember Alcoi-València",
       "description": "Plataforma web oficial de la iniciativa solidaria Movember Alcoi-València en 3 idiomas (ES/VA/EN), construida con Next.js, Supabase, Three.js y Resend. Gestionó la campaña 2026 al completo: reservas de la Comida Solidaria, pedidos del Delantal Solidario con visor 3D interactivo y códigos de recogida, y el Reto Move 60K con marcador en directo, dorsal digital protegido por PIN e insignias. Se recaudaron 1.492 € íntegros para salud masculina y se alcanzaron 1.700 km colectivos (170 % de la meta). Actualmente en evolución hacia la sección general y la futura campaña 2027."
